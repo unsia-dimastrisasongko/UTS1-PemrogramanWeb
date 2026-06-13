@@ -1,0 +1,19 @@
+body {
+    padding-top: 56px;
+    background-color: #f4f6f9;
+}
+
+.hero-section {
+    background-color: #e9ecef;
+    padding: 3rem 1rem;
+}
+
+.profile-img {
+    max-width: 150px;
+    border-radius: 50%;
+}
+
+section {
+    padding: 2rem 0;
+    border-bottom: 1px solid #dee2e6;
+}

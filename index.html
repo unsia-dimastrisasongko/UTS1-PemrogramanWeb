@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<!--
+NAMA: Dimas Tri Sasongko
+NIM: 250401010339
+KELAS: IF203
+Nama Mata Kuliah: Pemrograman Web
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Dimas Tri Sasongko</title>
+
+    <!-- Bootstrap 5 CSS Lokal -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--
+      KOMENTAR: Bagian Navigasi Halaman (Navbar)
+      Menghubungkan link internal antar-section (Memenuhi kriteria e: minimal 3 link)
+    -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">CV Dimas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pengalaman">Pengalaman</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#keahlian">Keahlian & Sertifikasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portofolio">Portofolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--
+      KOMENTAR: Hero Section
+      Memenuhi kriteria a (Foto Diri) & c (Tag Heading h1 dan h3)
+    -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <!-- Gambar 1: Foto Diri (kriteria a & f). -->
+            <img src="https://ditrisa.my.id/assets/img/avatar.jpg" alt="Foto Profil Dimas Tri Sasongko"
+                class="profile-img img-thumbnail mb-3">
+            <h1 class="display-5 fw-bold">Dimas Tri Sasongko</h1>
+            <h3 class="text-secondary">AWS Cloud Engineer & DevOps Engineer</h3>
+            <p class="lead">Spesialis di bidang infrastruktur cloud (AWS) dan keamanan siber dengan 3+ tahun pengalaman.
+            </p>
+        </div>
+    </header>
+
+    <!--
+      KOMENTAR: Tentang Saya
+      Memenuhi kriteria b (Minimal 2 Paragraf deskripsi diri) & d (Text Formatting)
+    -->
+    <section id="tentang">
+        <div class="container">
+            <h2>Tentang Saya</h2>
+
+            <!-- Paragraf 1 & Text Formatting (kriteria b & d) -->
+            <p>
+                Saya adalah seorang <strong>AWS Cloud Engineer</strong> dan <strong>DevOps Engineer</strong> yang sangat
+                berfokus pada arsitektur sistem dengan ketersediaan tinggi (<em>high-availability systems</em>). Saya
+                memiliki lebih dari 3 tahun pengalaman kerja praktis dalam membangun, memelihara, dan mengamankan
+                lingkungan komputasi awan. Fokus utama saya mencakup administrasi server <u>Linux</u>, otomatisasi
+                proses CI/CD, dan penerapan praktik DevOps.
+            </p>
+
+            <!-- Paragraf 2 & Text Formatting (kriteria b & d) -->
+            <p>
+                Selain mengelola infrastruktur, saya juga sangat peduli dengan sisi keamanan siber. Saya aktif
+                mengimplementasikan solusi <mark>CrowdStrike EDR (Endpoint Detection and Response)</mark> untuk
+                melindungi sistem dari ancaman. Saya juga sering membagikan pengetahuan saya dengan menulis artikel
+                teknis terkait kontainerisasi aplikasi dan AWS Well-Architected Framework.
+            </p>
+        </div>
+    </section>
+
+    <!--
+      KOMENTAR: Pendidikan & Pengalaman
+      Memenuhi kriteria g (Minimal 2 Tabel)
+    -->
+    <section id="pengalaman" class="bg-white">
+        <div class="container">
+            <h2 class="mb-4">Pengalaman Kerja Terakhir</h2>
+
+            <div class="row">
+                <!-- Tabel 1: Pengalaman Utama (kriteria g) -->
+                <div class="col-md-6 mb-4">
+                    <h4>Pengalaman Profesional</h4>
+                    <table class="table table-bordered table-striped mt-3">
+                        <thead>
+                            <tr>
+                                <th>Posisi</th>
+                                <th>Perusahaan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>AWS Cloud Engineer</strong></td>
+                                <td>Westcon-Comstor Indonesia</td>
+                            </tr>
+                            <tr>
+                                <td><strong>DevOps Engineer</strong></td>
+                                <td>Rolling Glory</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Tabel 2: Pengalaman Sebelumnya (kriteria g) -->
+                <div class="col-md-6 mb-4">
+                    <h4>Pengalaman Karir Awal</h4>
+                    <table class="table table-bordered table-striped mt-3">
+                        <thead>
+                            <tr>
+                                <th>Posisi</th>
+                                <th>Perusahaan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>System Administrator</strong></td>
+                                <td>PT Ansvia</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Network Engineer</strong></td>
+                                <td>PT eBedesk Teknologi</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+      KOMENTAR: Keahlian
+      Memenuhi kriteria h (Minimal 2 List)
+    -->
+    <section id="keahlian">
+        <div class="container">
+            <h2>Keahlian & Sertifikasi</h2>
+            <div class="row mt-4">
+                <!-- List 1: Unordered List Keahlian (kriteria h) -->
+                <div class="col-md-6 mb-3">
+                    <h4>Keahlian Teknis Terkemuka</h4>
+                    <ul>
+                        <li>Layanan Cloud AWS (S3, EC2, Lambda, DynamoDB, SNS)</li>
+                        <li>Infrastruktur sebagai Kode (Terraform)</li>
+                        <li>Sistem Operasi Linux & Administrasi</li>
+                        <li>Keamanan Siber & Solusi CrowdStrike</li>
+                    </ul>
+                </div>
+
+                <!-- List 2: Ordered List Sertifikasi (kriteria h) -->
+                <div class="col-md-6 mb-3">
+                    <h4>Sertifikasi Utama (Lebih dari 10 total)</h4>
+                    <ol>
+                        <li>AWS Certified Solutions Architect – Associate</li>
+                        <li>AWS Certified AI Practitioner</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+      KOMENTAR: Portofolio Proyek
+      Memenuhi kriteria f (Minimal 3 Gambar keseluruhan - Gambar 2, 3, dan 4 berada disini)
+    -->
+    <section id="portofolio" class="bg-white">
+        <div class="container">
+            <h2 class="mb-4">Portofolio & Proyek</h2>
+            <div class="row">
+                <!-- Proyek 1 -->
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <!-- Gambar 2 (kriteria f) -->
+                        <img src="images/portfolio1.jpg" class="card-img-top" alt="Proyek AWS Migration">
+                        <div class="card-body">
+                            <h5 class="card-title">Enterprise AWS Migration</h5>
+                            <p class="card-text text-muted">Migrasi sistem lokal (on-prem) yang kompleks menuju cloud
+                                AWS menggunakan Terraform.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyek 2 -->
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <!-- Gambar 3 (kriteria f) -->
+                        <img src="images/portfolio2.jpg" class="card-img-top" alt="Proyek Security">
+                        <div class="card-body">
+                            <h5 class="card-title">Security Guardrails</h5>
+                            <p class="card-text text-muted">Otomatisasi proses audit keamanan dan kepatuhan menggunakan
+                                AWS Config dan fungsi Lambda.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyek 3 -->
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <!-- Gambar 4 (kriteria f) -->
+                        <img src="images/portfolio3.jpg" class="card-img-top" alt="Proyek Serverless">
+                        <div class="card-body">
+                            <h5 class="card-title">Serverless Analytics</h5>
+                            <p class="card-text text-muted">Pembuatan event-driven data processing pipeline menggunakan
+                                layanan S3, SNS, dan DynamoDB.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+      KOMENTAR: Kontak
+      Memenuhi kriteria e (Minimal 3 link keseluruhan - Terdapat link eksternal Github & Twitter disini)
+    -->
+    <section id="kontak">
+        <div class="container text-center">
+            <h2>Hubungi Saya / Jejaring</h2>
+            <p>Kunjungi website utama saya atau media sosial berikut:</p>
+            <div class="mt-3">
+                <!-- Link Eksternal (kriteria e) -->
+                <a href="https://ditrisa.my.id/" target="_blank" class="btn btn-primary me-2">Website Utama Saya</a>
+                <a href="https://github.com/maginati0n" target="_blank" class="btn btn-dark me-2">GitHub Profil</a>
+                <a href="https://twitter.com/dimastrisngko" target="_blank" class="btn btn-info text-white">Twitter
+                    (X)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Dimas Tri Sasongko. Dibuat menggunakan Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle Lokal -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS Lokal -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
